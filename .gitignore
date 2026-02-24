@@ -1,0 +1,26 @@
+data/
+*.mp4
+*.avi
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Environment & secrets
+.env
+*.env
+
+# Model checkpoints
+checkpoints/
+
+# Experiment tracking
+mlruns/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Outputs
+outputs/
