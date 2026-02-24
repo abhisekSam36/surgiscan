@@ -1,0 +1,7 @@
+artifact_location: /Users/abhiseksamantray/surgiscan/runs/mlflow/211862703267531836
+creation_time: 1771920023171
+experiment_id: '211862703267531836'
+last_update_time: 1771920023171
+lifecycle_stage: active
+name: outputs/yolo_training
+workspace: default

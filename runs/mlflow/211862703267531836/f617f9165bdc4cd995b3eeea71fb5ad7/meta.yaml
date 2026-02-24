@@ -1,0 +1,14 @@
+artifact_uri: /Users/abhiseksamantray/surgiscan/runs/mlflow/211862703267531836/f617f9165bdc4cd995b3eeea71fb5ad7/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '211862703267531836'
+lifecycle_stage: active
+run_id: f617f9165bdc4cd995b3eeea71fb5ad7
+run_name: tool_detector_v1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1771920023458
+status: 1
+tags: []
+user_id: abhiseksamantray
