@@ -4,7 +4,7 @@
 
 SurgiScan uses a fine-tuned YOLOv8 model to detect surgical instruments in real-time from laparoscopic video frames, infers the current surgical phase, and generates AI-powered procedure reports using Llama 3.1 via Groq.
 
-![SurgiScan Dashboard](docs/dashboard_preview.png)
+![SurgiScan Dashboard](/Users/abhiseksamantray/surgiscan/docs/Screenshot 2026-02-26 at 22.54.13.png)
 
 ---
 
